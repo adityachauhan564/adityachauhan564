@@ -30,13 +30,13 @@ I'm **Aditya Roshan Chauhan**, a Software Engineer with **3 years and 7 months o
 
 I have worked on backend applications across banking and healthcare domains, building REST APIs, microservices, database integrations, event-driven workflows, and cloud deployment pipelines.
 
-My technical experience also extends to TypeScript, JavaScript, Node.js, and modern web application development.
+My technical experience also extends to React JS, TypeScript, JavaScript, Node.js, and modern web application development.
 
 - 🔭 Working on backend services, distributed systems, and cloud-native applications.
 - ☕ Primary expertise: Java, Spring Boot, Microservices, REST APIs, and SQL.
 - 🔄 Interested in event-driven architecture, system design, and scalable applications.
 - ☁️ Hands-on experience with AWS, Docker, ECS, and CI/CD.
-- 🌐 Additional development experience with TypeScript, Node.js, and React ecosystem technologies.
+- 🌐 Full-stack web development experience with React JS (React 19, Vite, Tailwind CSS, TanStack Query), TypeScript, and Node.js.
 - 🧪 Focused on clean code, automated testing, debugging, and performance optimization.
 - 📍 Based in India.
 
@@ -57,43 +57,55 @@ My technical experience also extends to TypeScript, JavaScript, Node.js, and mod
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate"/>
 <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
 
-### 🟢 JavaScript & TypeScript Ecosystem
+### 🟢 React JS, JavaScript & TypeScript Ecosystem
 
+<img src="https://img.shields.io/badge/React_JS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React JS"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query"/>
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router"/>
 
 ### 🏗️ Architecture, APIs & Messaging
 
 <img src="https://img.shields.io/badge/Microservices-2563EB?style=for-the-badge&logo=githubactions&logoColor=white" alt="Microservices"/>
 <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
 <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
+<img src="https://img.shields.io/badge/Resilience4j-0891B2?style=for-the-badge" alt="Resilience4j"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 
 ### 🗄️ Databases & Data Technologies
 
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
 <img src="https://img.shields.io/badge/SQL%20%2F%20PL--SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL and PL SQL"/>
 
 ### ☁️ Cloud, DevOps & Infrastructure
 
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS"/>
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 
-**AWS Services:** EC2 · S3 · ECS Fargate · ECR · RDS · VPC · IAM · ALB · CloudFront · Route 53 · ACM · Secrets Manager · Parameter Store · CloudWatch
+**AWS Services:** EC2 · S3 · ECS Fargate · ECR · RDS · ElastiCache · Amazon MSK · Cloud Map · VPC · IAM · ALB · CloudFront · Route 53 · ACM · Secrets Manager · Parameter Store · CloudWatch
 
 ### 🧪 Testing & Development Tools
 
 <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5"/>
 <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=mockito&logoColor=white" alt="Mockito"/>
+<img src="https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Testcontainers"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
 <img src="https://img.shields.io/badge/TestNG-FF7043?style=for-the-badge&logo=testng&logoColor=white" alt="TestNG"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 
@@ -103,7 +115,28 @@ My technical experience also extends to TypeScript, JavaScript, Node.js, and mod
 
 ## 🚀 Featured Projects
 
-### 1. Paymesh — Event-Driven Digital Wallet Platform
+### 1. CommerceAdda — Multi-Vendor E-Commerce Marketplace
+
+**Java 21 · Spring Boot 3.4 · Microservices · React JS (React 19) · TypeScript · PostgreSQL · Apache Kafka · Redis · Terraform · AWS**
+
+A production-grade, event-driven multi-vendor e-commerce platform where a single shopper cart can mix items from multiple sellers and split checkout into a **Parent Order** and per-seller **Seller Sub-Orders**.
+
+**Backend & Distributed Systems:**
+- Architected **8 Spring Boot microservices** (`api-gateway`, `identity-service`, `catalog-service`, `cart-service`, `inventory-service`, `order-service`, `payment-service`, `notification-service`) plus a shared `common-events` contracts library.
+- Implemented an **Orchestrated Saga** in `order-service` with the **Transactional Outbox** pattern (`FOR UPDATE SKIP LOCKED`), `orderId` Kafka partitioning, `processed_events` idempotency, and `*.dlq` dead-letter topics.
+- Prevented overselling and deadlocks using deterministic `TreeMap` SKU locking, atomic conditional SQL updates (`available_qty >= :qty`), and safe `PAYMENT_UNKNOWN` reconciliation with **Resilience4j** (Retry + CircuitBreaker).
+- Built **Redis** token-bucket rate limiting at the API Gateway and cache-aside + write-eviction for product catalog queries.
+
+**Frontend (React JS) & Cloud Infrastructure:**
+- Built a 4-portal SPA (**Public Storefront**, **Customer Portal**, **Seller Workbench**, **Admin & Ops Console**) using **React JS (React 19)**, **TypeScript**, **Vite**, **Tailwind CSS**, **TanStack Query**, **React Router**, and **React Hook Form + Zod** with persisted Light/Dark themes.
+- Authored modular **Terraform** AWS IaC (ECS Fargate, ECR, ALB, RDS PostgreSQL 16, ElastiCache Redis, Amazon MSK, S3 + CloudFront OAC, Cloud Map, Secrets Manager) with **GitHub Actions** OIDC CI/CD and **Prometheus + Grafana** observability.
+- Verified with **81/81** Testcontainers backend integration tests, **9/9** Vitest UI tests, and **3/3** Playwright E2E tests.
+
+**Repository:** [CommerceAdda](https://github.com/adityachauhan564/CommerceAdda)
+
+---
+
+### 2. Paymesh — Event-Driven Digital Wallet Platform
 
 **Java 21 · Spring Boot · Microservices · Apache Kafka · MySQL**
 
@@ -125,7 +158,7 @@ A digital wallet platform designed around independent backend services and event
 
 ---
 
-### 2. Showtime — Movie Ticket Booking System
+### 3. Showtime — Movie Ticket Booking System
 
 **Java · Spring Boot · Spring Data JPA · Kafka · MySQL · Docker**
 
@@ -141,7 +174,7 @@ A backend application for movie discovery and ticket-booking workflows.
 
 ---
 
-### 3. Digital Library Management System
+### 4. Digital Library Management System
 
 **Java · Spring Boot · Spring Data JPA · MySQL**
 
@@ -156,7 +189,7 @@ A backend application for managing digital library resources.
 
 ---
 
-### 4. Healthcare EMR Platform — Backend & Cloud Engineering
+### 5. Healthcare EMR Platform — Backend & Cloud Engineering
 
 **Java · Spring Boot · Microservices · TypeScript · Node.js · React · PostgreSQL · AWS · Docker**
 
@@ -177,16 +210,17 @@ Hands-on experience with cloud deployment and infrastructure workflows.
 | Area | Technologies |
 | :--- | :--- |
 | **Compute** | EC2, ECS Fargate |
-| **Containers** | Docker, ECR |
-| **Networking** | VPC, Public/Private Subnets, Security Groups |
-| **Database** | Amazon RDS PostgreSQL |
+| **Containers & IaC** | Docker, Amazon ECR, Terraform |
+| **Networking & Discovery** | VPC, Public/Private Subnets, Security Groups, AWS Cloud Map |
+| **Database & Cache** | Amazon RDS PostgreSQL, ElastiCache Redis |
+| **Messaging** | Amazon MSK (Kafka) |
 | **Storage** | S3 |
 | **Content Delivery** | CloudFront |
 | **Load Balancing** | Application Load Balancer |
 | **Security** | IAM, ACM, Secrets Manager |
 | **Configuration** | Systems Manager Parameter Store |
 | **DNS** | Route 53 |
-| **Monitoring** | CloudWatch |
+| **Monitoring & Observability** | CloudWatch, Prometheus, Grafana |
 | **CI/CD** | GitHub Actions, OIDC |
 
 ---
